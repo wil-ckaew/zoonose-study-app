@@ -5,8 +5,8 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Estudos Zoonoses - IA',
-  description: 'Aplicativo inteligente para estudos de concurso de zoonoses',
+  title: 'Sistema Inteligente de Estudos - IA Avançada',
+  description: 'Sistema completo de estudos com IA avançada, questões dinâmicas e análise inteligente de editais',
 }
 
 export default function RootLayout({
@@ -16,11 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt-BR">
-      <body className={inter.className}>
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-green-50">
-          {children}
-        </div>
-      </body>
+      <body className={inter.className}>{children}</body>
     </html>
   )
 }

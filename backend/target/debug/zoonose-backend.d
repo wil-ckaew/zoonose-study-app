@@ -1,0 +1,1 @@
+/home/kimel/rust/zoonose-study-app/backend/target/debug/zoonose-backend: /home/kimel/rust/zoonose-study-app/backend/src/ai.rs /home/kimel/rust/zoonose-study-app/backend/src/handlers.rs /home/kimel/rust/zoonose-study-app/backend/src/main.rs /home/kimel/rust/zoonose-study-app/backend/src/models.rs

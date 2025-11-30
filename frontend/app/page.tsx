@@ -1,11 +1,5 @@
-'use client'
-
-import StudyInterface from '../components/StudyInterface'
+import MultiSubjectInterface from '../components/MultiSubjectInterface'
 
 export default function Home() {
-  return (
-    <main>
-      <StudyInterface />
-    </main>
-  )
+  return <MultiSubjectInterface />
 }
